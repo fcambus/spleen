@@ -160,6 +160,8 @@ To enable them, run `sudo dpkg-reconfigure fontconfig-config` and select
 
 ### Linux console
 
+#### fbcon
+
 Release tarballs provide PSF files for each size, `setfont` can be used
 to load and set the desired font.
 
@@ -167,6 +169,17 @@ With Linux 6.9 or later and kbd 2.7 or later, the 32x64 version can be
 doubled to 64x128, the maximum font size supported by fbcon:
 
 	setfont -d spleen-32x64.psfu
+
+#### Kmscon
+
+To use Spleen 16x32 with Kmscon, add the following directives to
+`/etc/kmscon/kmscon.conf`:
+
+	font-engine=psf
+	font-name=/usr/local/share/fonts/spleen-16x32.psfu
+	font-size=32
+
+Adjust the font path and size as needed.
 
 ### NetBSD console
 
