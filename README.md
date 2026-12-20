@@ -104,9 +104,10 @@ Spleen packages are available for:
 - [Debian][15]
 - [Ubuntu][16]
 - [MacPorts][17]
-- [Guix][18]
-- [Gentoo][19]
-- [Alpine Linux][20]
+- [Homebrew][18]
+- [Guix][19]
+- [Gentoo][20]
+- [Alpine Linux][21]
 
 ## Manual installation
 
@@ -199,12 +200,12 @@ For example, to load Spleen 16x32:
 
 	vidcontrol -f spleen-16x32
 
-For persistent configuration, refer to the [FreeBSD documentation][21].
+For persistent configuration, refer to the [FreeBSD documentation][22].
 
 ### OpenType versions
 
 Spleen release tarballs now contains OTF versions generated automatically
-from the BDF files, using [bdf2sfd][22]. Each font has a different name,
+from the BDF files, using [bdf2sfd][23]. Each font has a different name,
 allowing them to be installed alongside.
 
 Please note that OTF versions should be used as last resort, always prefer
@@ -244,10 +245,10 @@ Spleen is developed by Frederic Cambus.
 
 ## Resources
 
-- [Spleen - Monospaced bitmap fonts][23] (2018)
-- [New console font Spleen made default][24] (2019)
-- [NetBSD, CTWM, and Spleen][25] (2021)
-- [Spleen 2.0.0 released with full CP437 support][26] (2023)
+- [Spleen - Monospaced bitmap fonts][24] (2018)
+- [New console font Spleen made default][25] (2019)
+- [NetBSD, CTWM, and Spleen][26] (2021)
+- [Spleen 2.0.0 released with full CP437 support][27] (2023)
 
 GitHub: https://github.com/fcambus/spleen
 
@@ -255,22 +256,22 @@ GitHub: https://github.com/fcambus/spleen
 
 - Spleen was originally created in 2018 as a 5x8 font for small OLED displays
   supported by OpenBSD
-- Spleen was imported in the OpenBSD src tree in [September 2018][27]
-- Spleen is the default font for OpenBSD consoles since [January 2019][28]
-- Spleen was imported in the NetBSD src tree in [March 2019][29]
-- Spleen was imported in the NetBSD xsrc tree in [October 2020][30]
-- Spleen 12x24 was used in the Haiku [kernel debugger][31] (on high resolution
+- Spleen was imported in the OpenBSD src tree in [September 2018][28]
+- Spleen is the default font for OpenBSD consoles since [January 2019][29]
+- Spleen was imported in the NetBSD src tree in [March 2019][30]
+- Spleen was imported in the NetBSD xsrc tree in [October 2020][31]
+- Spleen 12x24 was used in the Haiku [kernel debugger][32] (on high resolution
   displays) from May 2021 to June 2022
-- Spleen was imported in the FreeBSD base system in [May 2023][32]
-- [msTERM][33], a Terminal program for MailStation devices uses Spleen 5x8
-- [FBInk][34], a library to print text & images to an eInk Linux framebuffer
+- Spleen was imported in the FreeBSD base system in [May 2023][33]
+- [msTERM][34], a Terminal program for MailStation devices uses Spleen 5x8
+- [FBInk][35], a library to print text & images to an eInk Linux framebuffer
   embeds Spleen 16x32
-- [U8g2][35], a monochrome graphics library for embedded devices includes
+- [U8g2][36], a monochrome graphics library for embedded devices includes
   all Spleen sizes
-- [Ansilove][36], an ANSI and ASCII art to PNG converter includes Spleen 8x16
-- [pspssh][37], an SSH client for the PlayStation Portable, uses Spleen 6x12
-- [MisterZine][38], an arcade frontend for MiSTer FPGA, uses Spleen 5x8 and 6x12
-- [reticulum-tdeck][39], firmware for the LilyGO T-Deck LoRa communicator,
+- [Ansilove][37], an ANSI and ASCII art to PNG converter includes Spleen 8x16
+- [pspssh][38], an SSH client for the PlayStation Portable, uses Spleen 6x12
+- [MisterZine][39], an arcade frontend for MiSTer FPGA, uses Spleen 5x8 and 6x12
+- [reticulum-tdeck][40], firmware for the LilyGO T-Deck LoRa communicator,
   uses Spleen 6x12 and 8x16
 
 [1]: https://www.cambus.net/content/2018/09/spleen-hello.png
@@ -290,25 +291,26 @@ GitHub: https://github.com/fcambus/spleen
 [15]: https://packages.debian.org/search?keywords=spleen
 [16]: https://packages.ubuntu.com/search?keywords=spleen
 [17]: https://ports.macports.org/port/font-spleen/
-[18]: https://packages.guix.gnu.org/packages/font-spleen/
-[19]: https://packages.gentoo.org/packages/media-fonts/spleen
-[20]: https://pkgs.alpinelinux.org/packages?name=font-spleen
-[21]: https://docs.freebsd.org/en/books/accessibility/virtual-terminal/#vt4-font
-[22]: https://github.com/fcambus/bdf2sfd
-[23]: https://www.cambus.net/spleen-monospaced-bitmap-fonts/
-[24]: https://undeadly.org/cgi?action=article;sid=20190110064857
-[25]: https://www.cambus.net/netbsd-ctwm-and-spleen/
-[26]: https://www.cambus.net/spleen-2.0.0-released-with-full-cp437-support/
-[27]: https://freshbsd.org/openbsd/src/commit/5raMrDMpYlPYW01H
-[28]: https://freshbsd.org/openbsd/src/commit/MoBCxKiAlFajRvSm
-[29]: https://freshbsd.org/netbsd/src/commit/TAJuMl9caBpVjGfB
-[30]: https://freshbsd.org/netbsd/xsrc/commit/ltINGQFMDlVR4drC
-[31]: https://git.haiku-os.org/haiku/commit/?id=29a109bd6c01ce71bb61177ee9ff0417e74c1e18
-[32]: https://cgit.freebsd.org/src/commit/?id=0d66206fff44
-[33]: https://github.com/jcs/msTERM
-[34]: https://github.com/NiLuJe/FBInk
-[35]: https://github.com/olikraus/u8g2/wiki/fntgrpspleen
-[36]: https://www.ansilove.org
-[37]: https://github.com/cobanov/pspssh
-[38]: https://github.com/matijaerceg/misterzine-on-device
-[39]: https://github.com/varna9000/reticulum-tdeck
+[18]: https://formulae.brew.sh/cask/font-spleen
+[19]: https://packages.guix.gnu.org/packages/font-spleen/
+[20]: https://packages.gentoo.org/packages/media-fonts/spleen
+[21]: https://pkgs.alpinelinux.org/packages?name=font-spleen
+[22]: https://docs.freebsd.org/en/books/accessibility/virtual-terminal/#vt4-font
+[23]: https://github.com/fcambus/bdf2sfd
+[24]: https://www.cambus.net/spleen-monospaced-bitmap-fonts/
+[25]: https://undeadly.org/cgi?action=article;sid=20190110064857
+[26]: https://www.cambus.net/netbsd-ctwm-and-spleen/
+[27]: https://www.cambus.net/spleen-2.0.0-released-with-full-cp437-support/
+[28]: https://freshbsd.org/openbsd/src/commit/5raMrDMpYlPYW01H
+[29]: https://freshbsd.org/openbsd/src/commit/MoBCxKiAlFajRvSm
+[30]: https://freshbsd.org/netbsd/src/commit/TAJuMl9caBpVjGfB
+[31]: https://freshbsd.org/netbsd/xsrc/commit/ltINGQFMDlVR4drC
+[32]: https://git.haiku-os.org/haiku/commit/?id=29a109bd6c01ce71bb61177ee9ff0417e74c1e18
+[33]: https://cgit.freebsd.org/src/commit/?id=0d66206fff44
+[34]: https://github.com/jcs/msTERM
+[35]: https://github.com/NiLuJe/FBInk
+[36]: https://github.com/olikraus/u8g2/wiki/fntgrpspleen
+[37]: https://www.ansilove.org
+[38]: https://github.com/cobanov/pspssh
+[39]: https://github.com/matijaerceg/misterzine-on-device
+[40]: https://github.com/varna9000/reticulum-tdeck
