@@ -232,6 +232,24 @@ fonts should be used at their native pixel sizes, with font smoothing and
 anti-aliasing disabled when possible, to preserve the original bitmap
 appearance.
 
+For example, to use Spleen 16x32 in a web page, place the font files alongside
+your CSS file and use the following CSS snippet:
+
+```css
+@font-face {
+	font-family: 'Spleen';
+	src: url('spleen-16x32.woff2') format('woff2'),
+	     url('spleen-16x32.woff') format('woff');
+}
+
+body {
+	font-family: 'Spleen', monospace;
+	font-size: 32px;
+	line-height: 32px;
+	-webkit-font-smoothing: none;
+}
+```
+
 ## License
 
 Spleen is released under the BSD 2-Clause license. See `LICENSE` file for
